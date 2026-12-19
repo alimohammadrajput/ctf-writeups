@@ -12,6 +12,7 @@ Competition writeups, post-event recaps, and reusable solve templates from solo 
 | **TechBiz Security CTF 0.1** | **3rd Place (Nationwide)** | Solo (`AMRajput`) · 12/12 solved (3,330 pts) | [View Recap](./2026-techbiz-ctf-0.1/) |
 | **SuperComp 2026 (Bahria Univ.)** | **5th Place** | Team Lead · `BLACKSTROKE` | — |
 | **E33-CYBERSTRIX 2026 (DSU)** | **5th Place** | Team Lead · `BLACKSTROKE` | — |
+| **CTF TEKNOFEST 4.0 × AIRICE** *(Air Univ.)* | **13th Place** | Team Lead · `BLACKSTROKE` · 230 pts (160 individual) | [View Recap](./2026-teknofest-4.0-air-ice/) |
 | **HACK THE WEB CTF 2026** | **180 / 1,263** | Solo (`AMRajput`) | — |
 | **CyberSENTS CTF 3.0 (NED Univ.)** | **26th Place** | Team Lead · `BLACKSTROKE` | — |
 | **SecLeaf Q4 Operations CTF** | **185th Place** | Team Lead · `Cyphrion` | — |
